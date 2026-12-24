@@ -1,0 +1,212 @@
+/* RENKLER */
+:root {
+  --koyu: #0f4c5c;
+  --zemin: #eef6f4;
+  --sari: #ffb703;
+  --yazi: #102a30;
+}
+
+/* GENEL AYARLAR */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;    
+}
+
+
+html {
+font-family:"Figtree",sans-serif;
+background: var(--zemin);
+color: var(--yazi);
+line-height: 1.6;   
+}
+
+h1,h2,h3,.logo {
+font-family: "Bricolage grotesque", sans-serif;
+line-height: 1.15;    
+}
+
+a {
+color: inherit;    
+}
+
+header,section,.fotter {
+  padding-inline: max(20px, calc((100% - 1080px) / 2));
+}
+
+section {
+padding-block: 64px;    
+}
+
+/* ÜST MENÜ */
+header {
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 12px;
+padding-block: 20px;    
+}
+
+.logo {
+font-size: 1.3rem;
+font-weight: 300;
+text-decoration: none;    
+}
+
+nav {
+display: flex;
+gap: 20px;    
+}
+
+nav a {
+text-decoration: none;    
+}
+
+
+/* KARŞILAMA VE RANDEVU DÜZENİ */
+.hero,.randevu {
+display: grid;
+grid-template-columns: 1.2fr 1fr;
+gap: 48px;
+align-items: center;
+}
+
+h1 {
+font-size: clamp(2.4rem 6vw, 4.2rem);
+color: var(--koyu);    
+}
+
+h2 {
+font-size: 1.9rem;
+margin-bottom: 20px;    
+}
+
+.hero p {
+margin: 20px 0;
+max-width: 45ch;    
+}
+
+.btn {
+display: inline-block;
+background: var(--sari);
+color: var(--yazi);
+border: 0;
+border-radius: 40px;
+padding: 14px 28px;
+font: 600 1rem Figtree, sans-serif;
+text-decoration: none;
+cursor: pointer;   
+}
+
+/* AĞRI BÖLGESİ SEÇİCİ */
+.secici {
+background: var(--koyu);
+color: #fff;
+padding: 32px;
+border-radius: 120px 24px 24px 24px;    
+}
+
+
+.secici h2 {
+padding: 48px;    
+}
+
+.bolgeler {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;    
+}
+
+.bolgeler button {
+background: none;
+color:#fff;
+border: solid 1px #ffff66;
+border-radius: 30px;
+padding: 8px 16px;
+font: inherit;
+cursor: pointer;    
+}
+
+.bolgeler button [aria-pressed="true"] {
+background: var(--sari);
+border-color: var(--sari);
+color: var(--yazi);    
+}
+
+#bilgi {
+min-height: 5em;    
+}
+
+/* HİZMETLER */
+.hizmetler {
+ list-style: none;
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 0 48px;  
+}
+
+.hizmetler li {
+padding: 24px 0;
+border-top: 2px solid var(--koyu);    
+}
+
+/* SÜREÇ */
+#surec {
+display: flex;
+grid-template-columns: repeat(3, 1fr);
+gap: 32px;
+padding-left: 20px;    
+}
+
+.surec li::marker {
+font: 700 1.5rem "Bricolage Grotesque";
+color: var(--koyu);    
+}
+
+/* RANDEVU FORMU */
+.randevu {
+  background: var(--koyu);
+  color: #fff;
+  align-items: start;  
+}
+
+form {
+display: grid;
+gap: 16px;    
+}
+
+label {
+display: grid;
+gap: 6px;
+font-weight: 600;    
+}
+
+.input,select {
+font: inherit;
+padding: 12px;
+border: 0;
+border-radius: 10px;
+width: 100%;    
+}
+
+.focus-visible {
+outline:  3px solid var(--sari);
+outline-offset: 2px;    
+}
+
+/* ALT BİLGİ */
+.footer {
+padding-block: 24px;    
+}
+
+/* TELEFON GÖRÜNÜMÜ */
+@media (max-width: 760px) {
+.hero,.randevu,.hizmetler,.surec {
+grid-template-columns: 1fr;    
+}    
+}
+@media (prefers-reduced-motion: reduce) {
+html {
+scroll-behavior: auto;    
+}    
+}

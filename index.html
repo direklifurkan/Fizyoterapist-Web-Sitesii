@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fzt. Erhan Eren | Fizyoterapi ve Rehabilitasyon</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--ÜST MENÜ-->
+<header>
+ <a class="logo" href="#">Fzt.Erhan Eren</a>
+ <nav>
+ <a href="#Anasayfa">Anasayfa</a> 
+ <a href="#hizmetler">Hizmetler</a>
+ <a href="#sureç">Süreç</a>
+ <a href="#randevu">Randevu</a> 
+ </nav>
+ </header>
+ <!--KARŞILAMA-->
+<section class="hero">
+  <div>
+    <h1>Ağrısız Hareket Etmeye Yeniden Başlayın</h1>
+    <p>Size Özel değerlendirme, elle tedavi ve bire bir egzersiz programı ile bire bir fizyoterapi</p>
+    <a class="btn"  href="#randevu">Randevu Alın</a>
+  </div>
+  <div class="secici">
+    <h2>Neresi Ağrıyor</h2>
+    <div class="bolgeler">
+      <button data-="Boyun" aria-pressed="true"></button>
+      <button data-="Omuz">Omuz</button>
+      <button data-="Bel">Bel</button>
+      <button data-="Diz">Diz</button>
+      <button data-="Ayak bileği">Ayak bileği</button>
+    </div>
+    <p id="bilgi" aria-live="polite">
+  Uzun Süre ekran başında kalmak boynu zorlayabilir
+  Duruş analizi ve güçlenditme egzersizleri ile başlıyoruz
+    </p>
+    <a href="#randevu">Bu şikayet için Randevu Al</a>
+  </div>
+</section>
+<!--HİZMETLER-->
+<section id="Hizmetler">
+  <h2>Hizmetler</h2>
+  <ul class="hizmetler">
+        <li>
+        <h3>Manuel terapi</h3>
+        <p>Eklem ve kas hareketliliğini artırmaya yönelik elle uygulamalar.</p>
+      </li>
+      <li>
+        <h3>Ortopedik rehabilitasyon</h3>
+        <p>Ameliyat, kırık veya bağ yaralanması sonrası kontrollü iyileşme programı.</p>
+      </li>
+      <li>
+        <h3>Sporcu rehabilitasyonu</h3>
+        <p>Sakatlıktan spora güvenli dönüş için güç ve denge çalışmaları.</p>
+      </li>
+      <li>
+        <h3>Klinik pilates</h3>
+        <p>Duruş ve gövde kontrolü için fizyoterapist eşliğinde egzersiz.</p>
+      </li>
+    </ul>
+  </ul>
+</section>
+<!--HAKKIMDA-->
+<section id="hakkımda">
+  <h2>Hakkımda</h2>
+  <p>Ben Fzt Erhan Eren Her danışanın şikayetini ayrı ayrı dinliyorun</p>
+  Amacım günlük hayatınızda dah rahat hareket etmenize yardımcı olmak
+</section>
+<!--SÜREÇ-->
+<section dir="surec">
+  <h2>Süreç Nasıl İşliyor</h2>
+  <ol class="surec">
+         <li>
+        <h3>Değerlendirme</h3>
+        <p>Şikâyetinizi dinliyor, hareketlerinizi inceliyoruz.</p>
+      </li>
+      <li>
+        <h3>Plan</h3>
+        <p>Hedefinize göre seans sayısını ve yöntemi birlikte belirliyoruz.</p>
+      </li>
+      <li>
+        <h3>Tedavi ve takip</h3>
+        <p>Seansların yanında evde yapacağınız egzersizleri veriyoruz.</p>
+      </li>
+    </ol>
+  </ol>
+</section>
+<!--RANDEVU-->
+<section id="randevu" class="randevu">
+  <div>
+  <h2>Randevu İsteyin</h2>
+  <p>Fomu Doldurun,mesajınız whatssapta hazır açılsın
+  </p>  
+  <p>
+    Adres: İlçe,Şehir
+    Pazartesi-Cumartesi,09:00-19:00
+  </p>
+  </div>
+  <form id="form">
+    <label>
+      Adınız
+      <input id="ad" required>
+    </label>
+    <label>
+      Şikayet Bölgesi
+      <select id="bolge">
+        <option>Boyun</option>
+        <option>Omuz</option>
+        <option>Bel</option>
+        <option>Diz</option>
+        <option>Ayak Bileği</option>
+        <option>Diğer</option>
+      </select>
+    </label>
+    <label>
+      Uygun olduğunuz günlük
+      <input id="gun" type="date" required>
+    </label>
+<button class="btn">WhatsApp'tan Gönder</button>
+  </form>
+</section>
+<footer>
+  @ <span id="yil">Fzt.Erhan Eren</span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
